@@ -1,0 +1,38 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  transition: all 0.8s ease;
+  padding: 30px;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+iframe {
+  margin-top: 20px;
+}
+
+.chill {
+  background: #8ec5fc;
+  color: white;
+}
+
+.focus {
+  background: #222;
+  color: white;
+}
+
+.hype {
+  background: orange;
+  color: black;
+}
+
+.sad {
+  background: #4b6cb7;
+  color: white;
+}
